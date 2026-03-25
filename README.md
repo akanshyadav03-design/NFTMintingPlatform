@@ -1,4 +1,5 @@
 🚀 NFT Minting Platform (Soroban on Stellar)
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/499f348c-3157-4ae1-8711-7ae0c08e48a0" />
 
 ## 📌 Project Description
 
